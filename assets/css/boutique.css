@@ -30,7 +30,6 @@ body.page-boutique {
 /* Supprime la marge du menu qui double l'espace avant le catalogue. */
 .page-boutique header > nav > ul {
     margin-bottom: 0;
-    font-size: max(calc(32px - var(--retrait-mobile)), 2.25vw);
 }
 
 .boutique {
