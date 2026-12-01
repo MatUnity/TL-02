@@ -27,9 +27,10 @@ body.page-boutique {
     background-color: transparent;
 }
 
-/* Supprime la marge du menu qui double l'espace avant le catalogue. */
+/* Ajuste la taille du menu aux proportions de la maquette. */
 .page-boutique header > nav > ul {
     margin-bottom: 0;
+    font-size: max(calc(32px - var(--retrait-mobile)), calc(40 * var(--unite)));
 }
 
 .boutique {
