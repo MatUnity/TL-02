@@ -8,31 +8,6 @@ body.page-boutique {
     --carte: max(calc(410 * var(--unite)), clamp(0px, calc(820px - 84.536vw), 410px));
 }
 
-/* Voile de la banniere : couvre la photo, pas seulement le logo. */
-.page-boutique header > div {
-    position: relative;
-}
-
-.page-boutique header > div::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    inset-block: clamp(0px, calc(100vw - 1224px), 1.35vw);
-    background-color: rgba(0, 0, 0, 0.7);
-    pointer-events: none;
-}
-
-.page-boutique header > div > img {
-    position: relative;
-    background-color: transparent;
-}
-
-/* Ajuste la taille du menu aux proportions de la maquette. */
-.page-boutique header > nav > ul {
-    margin-bottom: 0;
-    font-size: max(calc(32px - var(--retrait-mobile)), calc(40 * var(--unite)));
-}
-
 .boutique {
     min-width: 0;
     padding: max(0px, calc(4.62vw - 50px), calc(29px - var(--retrait-mobile))) max(5px, calc(10 * var(--unite)))
