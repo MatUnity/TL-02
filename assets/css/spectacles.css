@@ -1,0 +1,155 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+}
+
+.spectacles_titre{
+	font-size: 80px;
+	text-align: center;
+}
+
+
+/*###########################################*/
+/*            FLEX_BOX_SPECTACLES            */
+/*###########################################*/
+
+.flex_box_spectacles{
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	padding: 1rem;
+}
+
+[class*=flex_item_spectacles]{
+	background-color: rgb(194, 127, 4, 0.6);
+	border: 1px solid hotpink;
+	display: grid;
+	grid-template-columns: 1fr auto;
+	padding: 2rem;
+}
+
+[class*=flex_item_spectacles] p{
+	margin-top: 1rem;
+}
+
+[class*=flex_item_spectacles] a{
+	align-self: center;
+	background-color: hotpink;
+	border: 1px solid yellow;
+	color: black;
+	grid-column: 2;
+	grid-row: 1 / span 3;
+	padding: 1rem;
+	text-decoration: none;
+}
+
+[class*=flex_item_spectacles] a:hover, [class*=flex_item_spectacles] a:focus{
+	background-color: white;
+}
+
+@media screen and (min-width: 800px){
+	.flex_box_spectacles{
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		grid-template-rows: repeat(11, 1fr);
+	}
+
+	.flex_item_spectacles1{
+		grid-column: 3 / span 3;
+		grid-row: 1 / span 1;
+	}
+
+	.flex_item_spectacles2{
+		grid-column: 2 / span 3;
+		grid-row: 2 / span 1;
+	}
+
+	.flex_item_spectacles3{
+		grid-column: 4 / span 3;
+		grid-row: 3 / span 1;
+	}
+
+	.flex_item_spectacles4{
+		grid-column: 1 / span 3;
+		grid-row: 4 / span 1;
+	}
+
+	.flex_item_spectacles5{
+		grid-column: 2 / span 3;
+		grid-row: 5 / span 1;
+	}
+
+	.flex_item_spectacles6{
+		grid-column: 3 / span 3;
+		grid-row: 6 / span 1;
+	}
+
+	.flex_item_spectacles7{
+		grid-column: 4 / span 3;
+		grid-row: 7 / span 1;
+	}
+
+	.flex_item_spectacles8{
+		grid-column: 2 / span 3;
+		grid-row: 8 / span 1;
+	}
+
+	.flex_item_spectacles9{
+		grid-column: 5 / span 3;
+		grid-row: 8 / span 1;
+	}
+
+	.flex_item_spectacles10{
+		grid-column: 3 / span 3;
+		grid-row: 9 / span 1;
+	}
+
+	.flex_item_spectacles11{
+		grid-column: 4 / span 3;
+		grid-row: 10 / span 1;
+	}
+
+	.flex_item_spectacles12{
+		grid-column: 3 / span 3;
+		grid-row: 11 / span 1;
+	}
+}
+
+
+/*###########################################*/
+/*                 ABONNEMENT                */
+/*###########################################*/
+
+
+.abonnement_spectacle{
+	padding: 1rem;
+}
+
+.abonnement_spectacle button{
+	background-color: #f5c555;
+	border: none;
+	color: white;
+	cursor: pointer;
+	font: inherit;
+	letter-spacing: 0.5rem;
+	padding: 1.5rem;
+	width: 100%;
+}
+.abonnement_spectacle button:hover, .abonnement_spectacle button:focus{
+	background-color: hotpink;
+	color: black;
+}
