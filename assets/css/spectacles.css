@@ -153,3 +153,79 @@ time, mark, audio, video{
 	background-color: hotpink;
 	color: black;
 }
+
+/*###########################################*/
+/*            FENÊTRE ABONNEMENT             */
+/*###########################################*/
+
+.fenetre_abonnement{
+	background-color: #f5c555;
+	border: none;
+	color: white;
+	padding: 0;
+	width: min(90vw, 36rem);
+}
+
+.fenetre_abonnement::backdrop{
+	background-color: rgba(0, 0, 0, 0.7);
+}
+
+.contenu_abonnement{
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	padding: 2rem 2rem 4rem;
+}
+
+.contenu_abonnement h2{
+	font-size: 2rem;
+	font-weight: 700;
+}
+
+.contenu_abonnement p{
+	font-size: 1.4rem;
+}
+
+
+.fermer_abonnement{
+	align-self: flex-end;
+	background: none;
+	border: none;
+	color: black;
+	cursor: pointer;
+	font: inherit;
+	font-size: 2rem;
+}
+
+.formulaire_abonnement{
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+
+.formulaire_abonnement input{
+	background: none;
+	border: none;
+	border-bottom: 1px solid black;
+	color: black;
+	font: inherit;
+	padding: 1rem;
+}
+
+.formulaire_abonnement input::placeholder{
+	color: black;
+}
+
+.soumettre_abonnement{
+	align-self: center;
+	background-color: white;
+	border: none;
+	color: black;
+	cursor: pointer;
+	font: inherit;
+	padding: 1.5rem;
+}
+
+.soumettre_abonnement:hover, .soumettre_abonnement:focus{
+	background-color: hotpink;
+}

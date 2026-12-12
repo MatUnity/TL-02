@@ -7,6 +7,7 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com">
 	<link href="https://fonts.googleapis.com/css2?family=Damion&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="./assets/css/app.css">
+	<script src="./assets/js/spectacles.js" defer></script>
 	<title>Spectacles</title>
 </head>
 <body class="page_spectacles">
@@ -101,8 +102,20 @@
 			</article>
 		</section>
 		<div class="abonnement_spectacle">
-			<button>S'ABONNER POUR ÊTRE AU COURANT DES DATES AJOUTÉES</button>
+			<button id="ouvrir_abonnement" class="ouvrir_abonnement" type="button" aria-controls="abonnement">S'ABONNER POUR ÊTRE AU COURANT DES DATES AJOUTÉES</button>
 		</div>
+		<dialog id="abonnement" class="fenetre_abonnement" aria-labelledby="abonnement_titre">
+			<div class="contenu_abonnement">
+				<button id="fermer_abonnement" class="fermer_abonnement" type="button" aria-label="Fermer">X</button>
+				<h2 id="abonnement_titre">S'ABONNER À L'INFOLETTRE</h2>
+				<p>Soyez au courant de nos prochains spectacles!</p>
+				<form class="formulaire_abonnement" method="dialog">
+					<label class="visuallyhidden" for="abonnement_courriel">Courriel</label>
+					<input id="abonnement_courriel" type="email" name="courriel" placeholder="Entrez votre courriel ici" required>
+					<button class="soumettre_abonnement" type="submit">SOUMETTRE</button>
+				</form>
+			</div>
+		</dialog>
 	</main>
 	<footer>
 		<div>
