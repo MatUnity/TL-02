@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELAZUR contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Damion&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body>
+    <header>
+    <div>
+        <img src="./assets/img/delazur_logo.png" alt="Logo de Delazur">
+        <h1 class="visuallyhidden">Delazur</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a class="serif" href="./index.html">Accueil</a></li>
+            <li><a class="serif" href="./spectacles.html">Spectacles</a></li>
+            <li><a class="serif" href="./boutique.html">Boutique</a></li>
+            <li><a class="serif" href="./contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Contact</h1>
+
+    <fieldset class="information-general">
+
+        <legend>Information général</legend>
+        <div>
+            <label for="prenom" >Prénom</label>
+            <input type="text" id="prenom" name="prenom">
+        </div>
+
+        <div>
+            <label for="nom" >Nom de famille</label>
+            <input type="text" id="nom" name="nom">
+        </div>
+
+        <div>
+            <label for="courriel">Adresse courriel</label>
+            <input type="email" id="courriel" name="courriel">
+        </div>
+
+        <div>
+            <label for="date-naissance">Date de naissance</label>
+            <input type="date" id="date-naissance" name="date-naissance">
+        </div>
+
+        <div>
+            <label for="age">Et ton âge?</label>
+            <input type="number" id="age" name="age">
+        </div>
+
+        <div>
+            <label for="numero">Numéro de téléphone</label>
+            <input type="tel" id="numero" name="numero">
+        </div>
+        
+    </fieldset>
+
+
+
+    <fieldset class="adresse-field">
+        <legend>Adresse</legend>
+
+        <div>
+            <label for="civique">Numéro civique</label>
+            <input type="text" id="civique" name="civique">
+        </div>
+
+        <div>
+            <label for="rue">Rue</label>
+            <input type="text" id="rue" name="rue">
+        </div>
+
+        <div>
+            <label for="province">Province</label>
+            <select name="province" id="province">
+                <option value="colombie-britanique">Colombie-britanique</option>
+                <option value="alberta">Alberta</option>
+                <option value="saskatchewan">Saskatchewan</option>
+                <option value="manitoba">Manitoba</option>
+                <option value="ontario">Ontario</option>
+                <option value="quebec">Québec</option>
+                <option value="nouveau-brunswick">Nouveau-brunswick</option>
+                <option value="ile-du-prince-edouard">Île-du-Prince-edouard</option>
+                <option value="nouvelle-ecosse">Nouvelle-ecosse</option>
+                <option value="terre-neuve-et-labrador">Terre-Neuve-et-Labrador</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="pays">Pays</label>
+            <input type="text" id="pays" name="pays">
+        </div>
+
+        <div>
+            <label for="code-postal">Code postal</label>
+            <input type="text" id="code-postal" name="code-postal">
+        </div>
+    </fieldset>
+
+    <fieldset class="autre">
+        <div>
+            <label for="couleur">Votre couleur préférée?</label>
+            <input type="color" id="couleur" name="couleur" value="#F2BAC9">
+        </div>
+
+        <div>
+            <label for="images-preferer">Vos images préférées?<label>
+            <input type="file" id="images-preferer" name="images-preferer" accept="images/png, image/jpeg">
+        </div>
+
+        <div>
+            <label for="images-preferer">Vos images préférées?<label>
+            <input type="file" id="images-preferer" name="images-preferer" accept="images/png, image/jpeg">
+        </div>
+
+        <div>
+            <label for="mois-preferer">Votre mois préféré? De quelle année?<label>
+            <input type="month" id="mois-preferer" name="mois-preferer">
+        </div>
+
+        <div>
+            <label for="semaine-preferer">Votre semaine préférée de tous les temps?<label>
+            <input
+                type="week"
+                name="semaine-preferer"
+                id="semaine-preferer"
+                min="2018-W18"
+                max="2018-W26"
+                />
+        </div>
+
+        <div>
+            <label for="note-site">Quelle note lui-donnez-vous?</label>
+            <input type="range" id="note-site" name="note-site" min="0" max="10" />
+        </div>
+
+        <div>
+            <label for="date-heure-show">La date et l'heure du show que tu veux venir voir?</label>
+            <input
+                type="datetime-local"
+                id="date-heure-show"
+                name="date-heure-show"
+                value="2018-06-12T19:30"
+                min="2000-06-07T00:00"
+                max="2026-12-14T00:00" />
+        </div>
+
+
+<fieldset class="checkbox">
+
+    <legend>Durant ce show, tu veux...</legend>
+        <div>
+            <label for="danser">Danser</label>
+            <input type="checkbox" id="danser" name="danser">
+
+            <label for="groover">Groover</label>
+            <input type="checkbox" id="groover" name="groover">
+
+            <label for="coucher-tard">Me coucher tard</label>
+            <input type="checkbox" id="coucher-tard" name="coucher-tard">
+        </div>
+</fieldset>
+
+
+    </fieldset>
+
+    <fieldse class="membre-pref">
+        <legend>Votre membre du groupe préféré?</legend>
+
+        <div>
+            <label for="alain">Alain Jasmine</label>
+            <input type="radio" id="alain" name="alain">
+
+            <label for="jacques">Jacques Danger</label>
+            <input type="radio" id="jacques" name="jacques">
+
+            <label for="dove">Dove</label>
+            <input type="radio" id="dove" name="dove">
+
+            <label for="dr-homme">Dr Homme</label>
+            <input type="radio" id="dr-homme" name="dr-homme">
+        </div>
+
+    </fieldse>
+
+    <div class="mdp">
+        <label for="mot-de-passe">Mot de paaaaaaaaaasse?</label>
+        <input type="password" id="mot-de-passe" name="mot-de-passe">
+    </div>
+
+    <div class="btn">
+        <button type="reset">Réinitialiser</button>
+        <button type="submit">Soumettre</button>
+    </div>
+
+</main>
+
+<footer>
+    <div>
+        <img src="/src/assets/img/delazur_logo.png" alt="Logo Delazur">
+    </div>
+    <div>
+        <ul>
+            <li><a href="/src/index.html">Accueil</a></li>
+            <li><a href="/src/spectacles.html">Spectacles</a></li>
+            <li><a href="/src/boutique.html">Boutique</a></li>
+            <li><a href="/src/contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <div>
+        <ul>
+            <li><a href="https://www.instagram.com/delazurband/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://music.apple.com/us/artist/delazur/1502322364" aria-label="Apple Music" target="_blank"><i class="fab fa-apple"></i></a></li>
+            <li><a href="https://music.youtube.com/channel/UCgWAueQ2PGlzKfPIjrtn05g" aria-label="Youtube Music" target="_blank"><i class="far fa-play-circle"></i></a></li>
+            <li><a href="https://www.facebook.com/delazurband/" aria-label="Facebook" target="_blank"><i class="fab fa-facebook"></i></a></li>
+            <li><a href="https://open.spotify.com/artist/1YG9iUkHCKcIEopGLn5QYb" aria-label="Spotify" target="_blank"><i class="fab fa-spotify"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UCNU_NVl0zzl5wluB0_9fNoA" aria-label="Youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+            <li><a href="https://fontawesome.com/icons/bandcamp?style=brands" aria-label="Bandcamp" target="_blank"><i class="fab fa-bandcamp"></i></a></li>
+        </ul>
+    </div>
+    <div>
+        <p>Conception et intégration multimédia</p>
+        <p>GR.09 - Décembre 2026</p>
+    </div>
+</footer>
+</body>
+</html>
