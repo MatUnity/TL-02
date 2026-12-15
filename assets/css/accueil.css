@@ -1,0 +1,309 @@
+/* Accueil : grille et typographie heritees du CSS commun. */
+.accueil {
+    min-width: 0;
+}
+
+/* Bandeau Azur Mimosa. */
+.accueil .album {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 400px;
+    padding: min(50px, 10%);
+    overflow: hidden;
+    background-color: #c49e44;
+    color: black;
+}
+
+.accueil .pochettes {
+    position: absolute;
+    top: 50%;
+    right: min(50px, 10%);
+    width: min(300px, 80%);
+    aspect-ratio: 1;
+    transform: translateY(-50%);
+}
+
+.accueil .pochettes img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.accueil .pochettes .pochette-principale {
+    display: block;
+}
+
+.accueil .album-infos {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 374px;
+    min-width: 0;
+    transform: translateY(22px);
+}
+
+.accueil .album h2 {
+    margin: 0 0 6rem;
+    font-size: clamp(3rem, 9.4vw, 6rem);
+    line-height: 1.15;
+}
+
+.accueil .spotify {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    color: black;
+    text-decoration: none;
+}
+
+.accueil .spotify strong,
+.accueil .spotify span {
+    display: block;
+}
+
+.accueil .spotify strong {
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+.accueil .spotify span {
+    font-size: 1.5rem;
+}
+
+.accueil .spotify i {
+    flex-shrink: 0;
+    font-size: 4.5rem;
+}
+
+.accueil .album:has(.spotify:hover),
+.accueil .album:has(.spotify:focus-visible) {
+    background-color: rgba(245, 197, 85, .8);
+}
+
+.accueil .spotify:hover .fa-spotify,
+.accueil .spotify:focus-visible .fa-spotify {
+    color: #1db954;
+}
+
+.accueil .spotify:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 4px;
+}
+
+/* Presentation du groupe. */
+.accueil .groupe {
+    padding: 100px 30px 50px;
+    background-color: black;
+}
+
+.accueil .groupe > h2 {
+    margin: 0 0 50px;
+    color: #d679a6;
+    font-size: 4rem;
+    font-weight: normal;
+}
+
+.accueil .groupe > p {
+    margin: 0 0 40px;
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+/* Cartes : portrait entier et tableau dans le meme espace.
+   Le contenu peut prolonger la carte sans agrandir le portrait. */
+.accueil .membres {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 42px;
+}
+
+.accueil .membre {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 300px;
+    max-width: 100%;
+    min-width: 0;
+    container-type: inline-size;
+    background-color: black;
+}
+
+.accueil .membre > img {
+    grid-area: 1 / 1;
+    align-self: start;
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: brightness(50%);
+}
+
+.accueil .membre-infos {
+    grid-area: 1 / 1;
+    position: relative;
+    z-index: 1;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: clamp(8px, 6.6667cqi, 20px);
+}
+
+.accueil .membre h3 {
+    flex-shrink: 0;
+    margin: 0 0 clamp(12px, 13.3333cqi, 40px);
+    color: #f5c555;
+    font-size: clamp(14px, 6.6667cqi, 20px);
+    font-weight: normal;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.accueil .membre table {
+    flex-shrink: 0;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.accueil .membre th,
+.accueil .membre td {
+    padding: clamp(2px, 2.6667cqi, 8px) 0;
+    border-bottom: 1px solid white;
+    text-align: left;
+    vertical-align: middle;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+}
+
+.accueil .membre th {
+    width: 50%;
+    padding-right: 4px;
+}
+
+.accueil .membre td {
+    width: 50%;
+}
+
+.accueil .membre:focus-visible {
+    outline: 2px solid #d679a6;
+    outline-offset: 4px;
+}
+
+/* Unique point de rupture de la disposition. */
+@media screen and (min-width: 800px) {
+    .accueil {
+        padding-top: 50px;
+    }
+
+    .accueil .album {
+        min-height: 0;
+        padding: clamp(25px, 4%, 50px);
+        justify-content: space-between;
+        gap: 2rem;
+    }
+
+    .accueil .pochettes {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        flex: 0 1 660px;
+        width: 48%;
+        max-width: 48%;
+        min-width: 0;
+        aspect-ratio: 11 / 5;
+    }
+
+    .accueil .pochettes img {
+        display: block;
+        width: 45.4545%;
+    }
+
+    .accueil .pochettes img:nth-child(1) { transform: translateX(120%); opacity: .07; }
+    .accueil .pochettes img:nth-child(2) { transform: translateX(106.67%); opacity: .12; }
+    .accueil .pochettes img:nth-child(3) { transform: translateX(93.33%); opacity: .18; }
+    .accueil .pochettes img:nth-child(4) { transform: translateX(80%); opacity: .25; }
+    .accueil .pochettes img:nth-child(5) { transform: translateX(66.67%); opacity: .32; }
+    .accueil .pochettes img:nth-child(6) { transform: translateX(53.33%); opacity: .40; }
+    .accueil .pochettes img:nth-child(7) { transform: translateX(40%); opacity: .50; }
+    .accueil .pochettes img:nth-child(8) { transform: translateX(26.67%); opacity: .60; }
+    .accueil .pochettes img:nth-child(9) { transform: translateX(13.33%); opacity: .75; }
+
+    .accueil .album-infos {
+        flex: 0 1 clamp(28rem, 36%, 465px);
+        max-width: 50%;
+        transform: none;
+    }
+
+    .accueil .album h2 {
+        font-size: clamp(3rem, 3.3vw, 6rem);
+        margin-bottom: clamp(3rem, 4vw, 6.8rem);
+    }
+
+    .accueil .spotify > div {
+        min-width: 0;
+    }
+
+    .accueil .spotify i {
+        font-size: clamp(2.5rem, 3vw, 5rem);
+    }
+
+    .accueil .groupe {
+        padding: clamp(60px, 5vw, 125px) 30px 20px;
+    }
+
+    .accueil .membres {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-evenly;
+        gap: 2rem;
+    }
+
+    .accueil .membre {
+        flex: 0 1 clamp(23rem, 13.75%, 300px);
+    }
+
+    .accueil .membre-infos {
+        padding: clamp(8px, 6.6667cqi, 20px);
+    }
+
+    .accueil .membre h3 {
+        font-size: clamp(14px, 8.3333cqi, 25px);
+        margin-bottom: clamp(8px, 8.3333cqi, 25px);
+    }
+
+    .accueil .membre th,
+    .accueil .membre td {
+        padding-top: clamp(2px, calc((100cqi - 150px) * .043333), 6.5px);
+        padding-bottom: clamp(2px, calc((100cqi - 150px) * .043333), 6.5px);
+    }
+}
+
+/* Meme breakpoint : activation du survol seulement avec un curseur. */
+@media screen and (min-width: 800px) and (hover: hover) and (pointer: fine) {
+    .accueil .membre > img {
+        filter: none;
+    }
+
+    .accueil .membre table {
+        display: none;
+    }
+
+    .accueil .membre:hover > img,
+    .accueil .membre:focus-within > img {
+        filter: brightness(50%);
+    }
+
+    .accueil .membre:hover table,
+    .accueil .membre:focus-within table {
+        display: table;
+    }
+}
