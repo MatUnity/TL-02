@@ -114,8 +114,7 @@
     line-height: 1.2;
 }
 
-/* Cartes : portrait entier et tableau dans le meme espace.
-   Le contenu peut prolonger la carte sans agrandir le portrait. */
+/* Cartes : portrait entier, nom fixe et tableau defilant. */
 .accueil .membres {
     display: flex;
     flex-direction: column;
@@ -152,9 +151,7 @@
     flex-direction: column;
     min-width: 0;
     padding: clamp(8px, 6.6667cqi, 20px);
-    overflow-y: auto;
-    overflow-x: hidden;
-    scrollbar-width: none;
+    overflow: hidden;
 }
 
 .accueil .membre h3 {
@@ -168,12 +165,24 @@
 }
 
 .accueil .membre table {
-    flex-shrink: 0;
+    display: block;
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
     width: 100%;
     table-layout: fixed;
     border-collapse: collapse;
     font-size: 12px;
     line-height: 1.2;
+}
+
+.accueil .membre table > tbody {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
 }
 
 .accueil .membre th,
