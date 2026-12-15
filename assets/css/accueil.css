@@ -124,31 +124,26 @@
 
 .accueil .membre {
     position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
     width: 300px;
     max-width: 100%;
     min-width: 0;
 }
 
 .accueil .membre > img {
-    grid-area: 1 / 1;
     display: block;
     width: 100%;
-    height: 100%;
-    min-height: 0;
-    object-fit: cover;
+    height: auto;
     filter: brightness(50%);
 }
 
 .accueil .membre-infos {
-    grid-area: 1 / 1;
-    position: relative;
+    position: absolute;
     z-index: 1;
-    min-width: 0;
+    inset: 0;
     padding: 20px;
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
 }
 
 .accueil .membre h3 {
@@ -291,6 +286,16 @@
 
     .accueil .membre td {
         padding-right: 0;
+    }
+
+        .accueil .membre:has(#dove) h3 {
+        margin-bottom: 1rem;
+    }
+
+    .accueil .membre:has(#dove) th,
+    .accueil .membre:has(#dove) td {
+        padding-top: .25rem;
+        padding-bottom: .25rem;
     }
 }
 
