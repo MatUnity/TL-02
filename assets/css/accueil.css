@@ -132,6 +132,7 @@
     min-width: 0;
     container-type: inline-size;
     background-color: black;
+    overflow: clip;
 }
 
 .accueil .membre > img {
