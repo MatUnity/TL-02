@@ -25,9 +25,9 @@
 			</ul>
 		</nav>
 	</header>
-	<main class="main_spectacles">
-		<h1 class=" serif spectacles_titre">Spectacles</h1>
-		<section class="flex_box_spectacles">
+	<main>
+		<h1 class="serif spectacles_titre">Spectacles</h1>
+		<div class="flex_box_spectacles">
 			<article class="flex_item_spectacles1">
 				<h2>Impérial Bell</h2>
 				<h3>28 mai 2027</h3>
@@ -100,20 +100,21 @@
 				<p>St-Eustache</p>
 				<a href="https://lezenithsteustache.ca/" target="_blank" rel="noopener noreferrer">VISITER LE SITE</a>
 			</article>
-		</section>
+		</div>
 		<div class="abonnement_spectacle">
-			<button id="ouvrir_abonnement" class="ouvrir_abonnement" type="button" aria-controls="abonnement">S'ABONNER POUR ÊTRE AU COURANT DES DATES AJOUTÉES</button>
+			<button id="ouvrir_abonnement" type="button" aria-controls="abonnement">S'ABONNER POUR ÊTRE AU COURANT DES DATES AJOUTÉES</button>
 		</div>
 		<dialog id="abonnement" class="fenetre_abonnement" aria-labelledby="abonnement_titre">
 			<div class="contenu_abonnement">
 				<button id="fermer_abonnement" class="fermer_abonnement" type="button" aria-label="Fermer">X</button>
 				<h2 id="abonnement_titre">S'ABONNER À L'INFOLETTRE</h2>
-				<p>Soyez au courant de nos prochains spectacles!</p>
-				<form class="formulaire_abonnement" method="dialog">
+				<p id="abonnement_message" role="status">Soyez au courant de nos prochains spectacles!</p>
+				<form id="formulaire_abonnement" class="formulaire_abonnement" novalidate>
 					<label class="visuallyhidden" for="abonnement_courriel">Courriel</label>
 					<input id="abonnement_courriel" type="email" name="courriel" placeholder="Entrez votre courriel ici" required>
 					<button class="soumettre_abonnement" type="submit">SOUMETTRE</button>
 				</form>
+				<button id="terminer_abonnement" class="soumettre_abonnement hidden" type="button">FERMER</button>
 			</div>
 		</dialog>
 	</main>
