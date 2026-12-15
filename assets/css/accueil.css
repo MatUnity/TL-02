@@ -144,14 +144,16 @@
 }
 
 .accueil .membre-infos {
-    grid-area: 1 / 1;
-    position: relative;
+    position: absolute;
+    inset: 0;
     z-index: 1;
-    align-self: start;
     display: flex;
     flex-direction: column;
     min-width: 0;
     padding: clamp(8px, 6.6667cqi, 20px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
 }
 
 .accueil .membre h3 {
@@ -294,7 +296,7 @@
     }
 
     .accueil .membre table {
-        display: none;
+        visibility: hidden;
     }
 
     .accueil .membre:hover > img,
@@ -304,6 +306,6 @@
 
     .accueil .membre:hover table,
     .accueil .membre:focus-within table {
-        display: table;
+        visibility: visible;
     }
 }
