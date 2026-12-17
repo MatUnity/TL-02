@@ -16,11 +16,12 @@ body{
     margin: 0;
     padding: 10px 0 25px;
     color:#D679A6 ;
-    font-family: Daimon;
+    font-family: "Damion";
     font-size: 2em;
     font-style: italic;
     text-align: center;
     text-transform: uppercase;
+
 }
 
 /* style pour le formulaire */
