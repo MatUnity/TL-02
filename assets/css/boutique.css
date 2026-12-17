@@ -8,6 +8,11 @@ body.page-boutique {
     --carte: max(calc(410 * var(--unite)), clamp(0px, calc(820px - 84.536vw), 410px));
 }
 
+/* Ajustement de l'espacement sous le menu. */
+.page-boutique header > nav > ul {
+    margin-bottom: 0;
+}
+
 .boutique {
     min-width: 0;
     padding: max(0px, calc(4.62vw - 50px), calc(29px - var(--retrait-mobile))) max(5px, calc(10 * var(--unite)))
@@ -24,8 +29,8 @@ body.page-boutique {
 
 .boutique .boutique-titre {
     color: #f5c555;
-    font-size: max(calc(40px - var(--retrait-mobile)), calc(50 * var(--unite)));
-    line-height: max(calc(48px - var(--retrait-mobile)), calc(60 * var(--unite)));
+    font-size: 5rem;
+    line-height: 6rem;
     font-weight: normal;
     text-align: center;
     text-transform: uppercase;
