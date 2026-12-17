@@ -22,7 +22,7 @@
             <li><a class="serif" href="./index.html">Accueil</a></li>
             <li><a class="serif" href="./spectacles.html">Spectacles</a></li>
             <li><a class="serif" href="./boutique.html">Boutique</a></li>
-            <li><a class="serif" href="./contact.html">Contact</a></li>
+            <li><a class="serif" href="./contact.html" aria-current="page">Contact</a></li>
         </ul>
     </nav>
 </header>
@@ -37,13 +37,13 @@
         <legend>Information général</legend>
         <div>
             <label for="prenom" >Prénom</label>
-            <input type="text" id="prenom" name="prenom" pattern="[A-Za-aÀ-ÿ' /-]{2,}" required>
+            <input type="text" id="prenom" name="prenom" pattern="[A-Za-aÀ-ÿ' /-]{2,}" aria-describedby="prenom-aide" required>
         
         </div>
 
         <div>
             <label for="nom" >Nom de famille</label>
-            <input type="text" id="nom" name="nom" pattern="[A-Za-aÀ-ÿ]{2,}" required>
+            <input type="text" id="nom" name="nom" pattern="[A-Za-aÀ-ÿ]{2,}" aria-describedby="nom-aide" required>
         </div>
 
         <div>
@@ -63,7 +63,7 @@
 
         <div>
             <label for="numero">Numéro de téléphone</label>
-            <input type="tel" id="numero" name="numero" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+            <input type="tel" id="numero" name="numero" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" aria-describedby="numero-aide" required>
         </div>
         
     </fieldset>
@@ -107,7 +107,7 @@
 
         <div>
             <label for="code-postal">Code postal</label>
-            <input type="text" id="code-postal" name="code-postal" pattern="[A-Za-z][0-9][A-Za-z][ ]?[0-9][A-Za-z][0-9]" required>
+            <input type="text" id="code-postal" name="code-postal" pattern="[A-Za-z][0-9][A-Za-z][ ]?[0-9][A-Za-z][0-9]" aria-describedby="code-aide" required>
         </div>
     </fieldset>
 
@@ -124,7 +124,7 @@
 
         <div>
             <label for="mois-preferer">Votre mois préféré? De quelle année?</label>
-            <input type="month" id="mois-preferer" name="mois-preferer">
+            <input type="month" id="mois-preferer" name="mois-preferer" aria-describedby="mois-aide">
         </div>
 
         <div>
@@ -134,7 +134,8 @@
                 name="semaine-preferer"
                 id="semaine-preferer"
                 min="2018-W18"
-                max="2018-W26"
+                max="2026-W26"
+                aria-describedby="semaine-aide"
                 />
         </div>
 
@@ -208,7 +209,7 @@
 
     <div class="mdp">
         <label for="mot-de-passe">Mot de paaaaaaaaaasse?</label>
-        <input type="password" id="mot-de-passe" name="mot-de-passe" pattern="Kaput Draconis" required>
+        <input type="password" id="mot-de-passe" name="mot-de-passe" pattern="Kaput Draconis" aria-describedby="mdp-aide" required>
     </div>
 
     <div class="btn">
