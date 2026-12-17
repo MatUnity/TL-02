@@ -37,7 +37,7 @@
         <legend>Information général</legend>
         <div>
             <label for="prenom" >Prénom</label>
-            <input type="text" id="prenom" name="prenom" pattern="[A-Za-aÀ-ÿ]{2,}" required>
+            <input type="text" id="prenom" name="prenom" pattern="[A-Za-aÀ-ÿ' /-]{2,}" required>
         
         </div>
 
@@ -107,7 +107,7 @@
 
         <div>
             <label for="code-postal">Code postal</label>
-            <input type="text" id="code-postal" name="code-postal" pattern="[A-Za-z][0-9][A-Za-z][ ][0-9][A-Za-z][0-9]" required>
+            <input type="text" id="code-postal" name="code-postal" pattern="[A-Za-z][0-9][A-Za-z][ ]?[0-9][A-Za-z][0-9]" required>
         </div>
     </fieldset>
 
@@ -208,7 +208,7 @@
 
     <div class="mdp">
         <label for="mot-de-passe">Mot de paaaaaaaaaasse?</label>
-        <input type="password" id="mot-de-passe" name="mot-de-passe" pattern="Kaput Draconis">
+        <input type="password" id="mot-de-passe" name="mot-de-passe" pattern="Kaput Draconis" required>
     </div>
 
     <div class="btn">
